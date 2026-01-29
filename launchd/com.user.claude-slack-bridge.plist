@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.user.claude-slack-bridge</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/YOUR_USERNAME/.local/bin/uv</string>
+        <string>run</string>
+        <string>python</string>
+        <string>-m</string>
+        <string>claude_slack_bridge</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/YOUR_USERNAME/Developer/personal/python/claude-slack-bridge</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>SLACK_BOT_TOKEN</key>
+        <string>YOUR_SLACK_BOT_TOKEN</string>
+        <key>SLACK_APP_TOKEN</key>
+        <string>YOUR_SLACK_APP_TOKEN</string>
+        <key>ALLOWED_SLACK_USER_IDS</key>
+        <string>YOUR_USER_ID</string>
+        <key>CLAUDE_WORK_DIR</key>
+        <string>/Users/YOUR_USERNAME/Developer/your-project</string>
+        <key>CLAUDE_CLI_PATH</key>
+        <string>/Users/YOUR_USERNAME/.asdf/installs/nodejs/20.5.1/bin/claude</string>
+        <key>LOG_LEVEL</key>
+        <string>INFO</string>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/YOUR_USERNAME/.claude-slack-bridge/logs/stdout.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/YOUR_USERNAME/.claude-slack-bridge/logs/stderr.log</string>
+
+    <key>ProcessType</key>
+    <string>Interactive</string>
+</dict>
+</plist>

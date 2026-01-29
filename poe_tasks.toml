@@ -1,0 +1,17 @@
+[tasks.check]
+help = "Run all code quality checks"
+sequence = [
+    { cmd = "ruff check src/ tests/" },
+    { cmd = "ruff format --check src/ tests/" },
+]
+
+[tasks.fix]
+help = "Auto-fix code quality issues"
+sequence = [
+    { cmd = "ruff check --fix src/ tests/" },
+    { cmd = "ruff format src/ tests/" },
+]
+
+[tasks.test]
+help = "Run test suite"
+cmd = "pytest tests/ -v"
