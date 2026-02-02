@@ -52,7 +52,9 @@ Icon
 # Environment and secrets
 .env
 .env.local
-.claude/settings.local.json
+
+# Claude Code configuration
+.claude/
 
 # Logs
 *.log
